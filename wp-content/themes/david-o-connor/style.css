@@ -1089,18 +1089,25 @@ textarea {
 	width: 55%;
 }
 .service-bottom-sub-heading {
-	width: 70% !important;
+	width: 65%;
+}
+.service-bottom-sub-heading p{
+	font-weight: 400 !important;
 }
 
 
+.home-service-image{
+	width: 100% !important;
+}
 
 
-
-
-
-
-
-
+.testimonial-cards-loop .elementor-loop-container{
+	padding: 20px;
+}
+.xero-para p{
+	width: 65%;
+	margin: 0 auto;
+}
 
 
 
@@ -1120,6 +1127,28 @@ textarea {
 /* ================responsive css ================ */
 
 @media (max-width: 1440px){
+	.footer-contact .elementor-icon-box-title{
+		margin-bottom: 5px;
+	}
+
+	.testimonial-cards-loop .elementor-loop-container{
+		padding: 15px;
+	}
+
+	.testimonial-comment p{
+		line-height: 1.5 !important;
+		margin-bottom: 10px;
+	}
+
+	.box-clip-path{
+		clip-path: polygon(
+			0 0,
+			calc(100% - 70px) 0,
+			100% 70px,
+			100% 100%,
+			0 100%
+		);
+	}
 	.request-form form .elementor-field-textual{
 		min-height: 50px;
 	}
@@ -1141,6 +1170,20 @@ textarea {
 
 
 @media (max-width: 1200px){
+	.box-clip-path{
+		clip-path: polygon(
+			0 0,
+			calc(100% - 60px) 0,
+			100% 60px,
+			100% 100%,
+			0 100%
+		);
+	}
+	.testimonial-cards-loop .elementor-loop-container{
+		padding: 10px;
+	}
+
+
 	.request-form form .elementor-field-textual{
 		min-height: 45px;
 	}
@@ -1159,8 +1202,37 @@ textarea {
 		padding-left: calc(15px / 2) !important;
 		margin-bottom: 15px !important;
 	}
+	.contact-form .elementor-template .elementor-element-413c820{
+		padding: 35px 55px 45px 55px;
+	}
 }
+
+@media (max-width: 880px){
+	.contact-office-box,
+	.contact-form-box{
+		width: 100% !important;
+	}
+	.service-bottom-heading{
+		width: 90%;
+	}
+	.service-bottom-sub-heading {
+		width: 85%;
+	}
+}
+
+
 @media (max-width: 767px){
+	.box-clip-path{
+		clip-path: polygon(
+			0 0,
+			calc(100% - 45px) 0,
+			100% 45px,
+			100% 100%,
+			0 100%
+		);
+	}
+
+
 	.request-form form .elementor-field-group{
 		padding-right: calc(10px / 2) !important;
 		padding-left: calc(10px / 2) !important;
@@ -1169,7 +1241,14 @@ textarea {
 	.request-form form .elementor-field-type-submit{
 		margin-bottom: 0 !important;
 	}
-	    .elementor-536 .elementor-element.elementor-element-b0a9885{
-			width: 100% !important;
-		}
+	.elementor-536 .elementor-element.elementor-element-b0a9885{
+		width: 100% !important;
+	}
+	.contact-form .elementor-template .elementor-element-413c820{
+		padding: 20px 35px 55px 35px;
+	}
+	.service-bottom-heading,
+	.service-bottom-sub-heading{
+		width: 100%;
+	}
 }
